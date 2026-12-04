@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tble Lines</title>
+    <style>
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding: 35px;
+            background-color: plum;
+            height: 500px;
+        }
+        h3{
+            color: chartreuse;
+        }
+        /*Table 1:Simple Line*/
+        .table1{
+            border-collapse: collapse;/*THIS IS THE MOST IMPORTANT LINE*/
+            width: 100%;
+        }
+        .table1 th,.table1 td{
+            border: 1px solid black;/*THIS DRAW THE LINES*/
+            padding: 10px;
+            text-align: left;
+}
+.table1 th{
+    background-color: darkseagreen;
+    color: white;
+}
+/*TABLE 2: ONLY BOTTOM LINES-MODERN STYLE*/
+.table2{
+    border-collapse:collapse ;
+    width: 100%;
+    background-color: wheat;
+}
+.table2 th,.table2 td{
+    border-bottom: 1px solid #ddd;/*ONLY BOTTOMS LINES*/
+    padding: 12px;
+    text-align: left;
+}
+.table2 th{
+    background-color: yellowgreen;
+    color: whitesmoke ;
+}
+/*TABLE 3: ZEBRA STRIPES-EASY TO READ*/
+.table3{
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+.table3 th, .table3 td{
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+.table3 th{
+    background-color: violet;
+    color: white;
+}
+/*THIS MAKES EVERY SECOND ROW GRAY*/
+.table3 tr:nth-child(even){
+    background-color: seagreen;
+}
+.table3 tr:hover{
+    background-color: rebeccapurple;/*WHEN MOUSE IS ON A ROW*/
+}
+        </style>
+</head>
+<body>
+    </h3> Table 1:Full lines-Like Exam Table</h3>
+    <table class="table1">
+    <tr>
+        <th>NAME</th>
+        <th>AGE</th>
+        <th>COUNTRY</th>
+    </tr>
+    <tr>
+        <td>Lawrence.</td>
+        <td>35.</td>
+        <td>Austria.</td>
+    </tr>
+    <tr>
+        <td>Corey.</td>
+        <td>44.</td>
+        <td>USA.</td>
+    </tr>
+    <tr>
+        <td>Maggie.</td>
+        <td>28.</td>
+        <td>Thailand.</td>
+    </tr>
+    </table>
+    <br><br>
+
+    <h3>Table 2:Bottom Lines- Website</h3>
+    <table class="table2">
+        <tr>
+            <th>PRODUCTS</th>
+            <th>PRICES</th>
+            <th>STATUS</th>
+        </tr>
+        <tr>
+            <td>Orange.</td>
+            <td>$1.</td>
+            <td>Available.</td>
+        </tr>
+        <tr>
+            <td>Grape.</td>
+            <td>$3.</td>
+            <td>Sold Out.</td>
+        </tr>
+        <tr>
+            <td>Power Bank.</td>
+            <td>$12.</td>
+            <td>Sold Out.</td>
+        </tr>
+    </table>
+    <br><br>
+
+    <h3>Table 3: Zebra Stripes</h3>
+    <table class="table3">
+        <tr>
+            <th>Student.</th>
+            <th>Maths.</th>
+            <th>English.</th>
+        </tr>
+        <tr>
+            <td>Zack.</td>
+            <td>55.</td>
+            <td>75.</td>
+        </tr>
+        <tr>
+            <td>Paul.</td>
+            <td>69.</td>
+            <td>59.</td>
+        </tr>
+        <tr>
+            <td>Montana.</td>
+            <td>50.</td>
+            <td>50.</td>
+        </tr>
+    </table>
+
+</body>
+</html>
